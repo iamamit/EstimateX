@@ -1,0 +1,5 @@
+{
+  "name": "EstimateX",
+  "description": "A dynamic Back-of-Envelope estimation tool for estimating resources, processes, and architecture across various industries using Gemini.",
+  "requestFramePermissions": []
+}
